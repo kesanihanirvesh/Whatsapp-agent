@@ -80,9 +80,9 @@ const CONTACTS = [
   {
     name: "Milky",
     number: "152025283203117",            // ← CHANGE THIS
-    relation: "Work colleague",
+    relation: "sister",
     about: `
-      - Senior designer at the same company
+      - dietition and fitness enthusiast
       - Very professional but also friendly outside work
       - Working together on a mobile app redesign project
       - Into yoga and healthy living

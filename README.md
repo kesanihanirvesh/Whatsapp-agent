@@ -1,6 +1,6 @@
 # 🤖 WhatsApp AI Agent
 
-A personal WhatsApp agent powered by Claude AI that impersonates you and replies to specific contacts based on your relationship context.
+A personal WhatsApp agent that impersonates you and replies to specific contacts based on your relationship context.
 
 ---
 
