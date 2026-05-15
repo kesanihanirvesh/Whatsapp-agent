@@ -1,0 +1,6 @@
+2026/05/15-08:15:40.904 6494 Creating DB C:\Users\khani\Downloads\whatsapp-agent (3)\whatsapp-agent\.session\session\Default\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb since it was missing.
+2026/05/15-08:15:41.031 6494 Reusing MANIFEST C:\Users\khani\Downloads\whatsapp-agent (3)\whatsapp-agent\.session\session\Default\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/15-08:15:43.072 6494 Level-0 table #5: started
+2026/05/15-08:15:43.081 6494 Level-0 table #5: 385 bytes OK
+2026/05/15-08:15:43.085 6494 Delete type=0 #3
+2026/05/15-08:15:43.088 6494 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

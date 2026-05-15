@@ -1,0 +1,54 @@
+2026/05/15-10:33:25.657 6fc8 Reusing MANIFEST C:\Users\khani\Downloads\whatsapp-agent (3)\whatsapp-agent\.session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/15-10:33:25.658 6fc8 Recovering log #1339
+2026/05/15-10:33:25.666 6fc8 Reusing old log C:\Users\khani\Downloads\whatsapp-agent (3)\whatsapp-agent\.session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001339.log 
+2026/05/15-10:33:26.308 97b8 Compacting 1@0 + 0@1 files
+2026/05/15-10:33:26.317 97b8 Generated table #1342@0: 14072 keys, 341551 bytes
+2026/05/15-10:33:26.324 97b8 Generated table #1343@0: 4145 keys, 167524 bytes
+2026/05/15-10:33:26.324 97b8 Compacted 1@0 + 0@1 files => 509075 bytes
+2026/05/15-10:33:26.325 97b8 compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/05/15-10:33:26.326 97b8 Delete type=2 #1340
+2026/05/15-10:33:27.135 6fc8 Compacting 1@1 + 8@2 files
+2026/05/15-10:33:27.197 6fc8 Generated table #1344@1: 27431 keys, 2260992 bytes
+2026/05/15-10:33:27.235 6fc8 Generated table #1345@1: 5522 keys, 2130581 bytes
+2026/05/15-10:33:27.287 6fc8 Generated table #1346@1: 26413 keys, 2149706 bytes
+2026/05/15-10:33:27.373 6fc8 Generated table #1347@1: 102329 keys, 2253157 bytes
+2026/05/15-10:33:27.447 6fc8 Generated table #1348@1: 101526 keys, 2251855 bytes
+2026/05/15-10:33:27.501 6fc8 Generated table #1349@1: 101811 keys, 2251921 bytes
+2026/05/15-10:33:27.548 6fc8 Generated table #1350@1: 67871 keys, 2216197 bytes
+2026/05/15-10:33:27.554 6fc8 Generated table #1351@1: 2068 keys, 127909 bytes
+2026/05/15-10:33:27.554 6fc8 Compacted 1@1 + 8@2 files => 15642318 bytes
+2026/05/15-10:33:27.555 6fc8 compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1330
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1331
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1332
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1333
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1334
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1335
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1336
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1337
+2026/05/15-10:33:27.556 6fc8 Delete type=2 #1343
+2026/05/15-10:33:27.639 6fc8 Compacting 1@1 + 10@2 files
+2026/05/15-10:33:27.677 6fc8 Generated table #1352@1: 53129 keys, 2249812 bytes
+2026/05/15-10:33:27.709 6fc8 Generated table #1353@1: 52025 keys, 2209837 bytes
+2026/05/15-10:33:27.747 6fc8 Generated table #1354@1: 39974 keys, 2203743 bytes
+2026/05/15-10:33:27.770 6fc8 Generated table #1355@1: 11850 keys, 2148758 bytes
+2026/05/15-10:33:27.785 6fc8 Generated table #1356@1: 1162 keys, 2136276 bytes
+2026/05/15-10:33:27.797 6fc8 Generated table #1357@1: 900 keys, 2127497 bytes
+2026/05/15-10:33:27.809 6fc8 Generated table #1358@1: 683 keys, 2127363 bytes
+2026/05/15-10:33:27.821 6fc8 Generated table #1359@1: 867 keys, 2130735 bytes
+2026/05/15-10:33:27.846 6fc8 Generated table #1360@1: 12398 keys, 2183550 bytes
+2026/05/15-10:33:27.889 6fc8 Generated table #1361@1: 20839 keys, 2258456 bytes
+2026/05/15-10:33:27.891 6fc8 Generated table #1362@1: 7 keys, 7294 bytes
+2026/05/15-10:33:27.891 6fc8 Compacted 1@1 + 10@2 files => 21783321 bytes
+2026/05/15-10:33:27.892 6fc8 compacted to: files[ 0 0 19 0 0 0 0 ]
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1320
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1321
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1322
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1323
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1324
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1325
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1326
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1327
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1328
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1329
+2026/05/15-10:33:27.893 6fc8 Delete type=2 #1342

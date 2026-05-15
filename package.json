@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-agent",
+  "version": "1.0.0",
+  "description": "Personal WhatsApp AI Agent powered by Claude",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.37.0",
+    "puppeteer": "^24.43.1",
+    "qrcode": "^1.5.3",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
