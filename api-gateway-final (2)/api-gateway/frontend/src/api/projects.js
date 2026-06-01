@@ -1,0 +1,10 @@
+import api from './client';
+export const listProjects = (orgId) => api.get(`/orgs/${orgId}/projects`).then(r => r.data);
+export const createProject = (orgId, data) => api.post(`/orgs/${orgId}/projects`, data).then(r => r.data);
+export const getProject = (id) => api.get(`/projects/${id}`).then(r => r.data);
+export const updateProject = (id, data) => api.put(`/projects/${id}`, data).then(r => r.data);
+export const deleteProject = (id) => api.delete(`/projects/${id}`).then(r => r.data);
+export const generateApiKey = (id, data) => api.post(`/projects/${id}/keys`, data).then(r => r.data);
+export const deleteApiKey = (id, keyId) => api.delete(`/projects/${id}/keys/${keyId}`).then(r => r.data);
+export const getAnalytics = (id, period) => api.get(`/projects/${id}/analytics`, { params: { period } }).then(r => r.data);
+export const getLogs = (id, params) => api.get(`/projects/${id}/logs`, { params }).then(r => r.data);
